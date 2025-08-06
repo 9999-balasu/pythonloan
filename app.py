@@ -66,7 +66,7 @@ if st.button("🔍 Predict Loan Eligibility"):
     # SHAP Explanation
     st.subheader("🧠 SHAP Explainability")
     shap_values = explainer.shap_values(input_df)
-    st.set_option('deprecation.showPyplotGlobalUse', False)
+   # st.set_option('deprecation.showPyplotGlobalUse', False)
     shap.summary_plot(shap_values, input_df, plot_type="bar")
     st.pyplot(bbox_inches='tight')
 
